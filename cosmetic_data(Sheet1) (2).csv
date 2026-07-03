@@ -1,0 +1,501 @@
+Product_name,Brand,Category,Usage_frequency,Price_USD,Price_INR,Price_Range_INR,Rating,Number_of_reviews,Product_Size,Skin_Type,Gender_Target,Packaging_Type,Main_ingredient,Cruelty_free,Country_of_origin
+Ultra Face Mask,Drunk Elephant,Blush,Weekly,67.85,5631.55,? 5000+,1.4,686,30ml,Sensitive,Female,Tube,Retinol,FALSE,Australia
+Ultra Lipstick,Laura Mercier,Makeup Remover,Occasional,116.43,9663.69,? 5000+,4.2,5483,250ml,Dry,Unisex,Bottle,Shea Butter,FALSE,UK
+Ultra Serum,Natasha Denona,Highlighter,Daily,90.84,7539.72,? 5000+,1.6,5039,100ml,Sensitive,Male,Compact,Aloe Vera,TRUE,Italy
+Divine Serum,Ilia Beauty,Face Mask,Occasional,55.17,4579.11,? 2000-? 4999,3.2,6202,250ml,Normal,Male,Tube,Glycerin,TRUE,South Korea
+Super Foundation,Charlotte Tilbury,Highlighter,Occasional,140.56,11666.48,? 5000+,1.7,297,100ml,Oily,Female,Compact,Glycerin,FALSE,Germany
+Super Eye Shadow,Danessa Myricks,Foundation,Weekly,135.82,11273.06,? 5000+,3.2,9405,150ml,Sensitive,Female,Compact,Glycerin,TRUE,UK
+Super Lip Gloss,Bourjois,Powder,Monthly,148.99,12366.17,? 5000+,2.5,2423,250ml,Normal,Female,Jar,Hyaluronic Acid,TRUE,Germany
+Ultra Cleanser,Bourjois,Lip Gloss,Daily,21.43,1778.69,? 1000-? 1999,4.3,8032,200ml,Sensitive,Male,Bottle,Vitamin C,TRUE,Italy
+Magic Highlighter,IT Cosmetics,CC Cream,Occasional,113.09,9386.47,? 5000+,3.3,2468,200ml,Combination,Unisex,Compact,Vitamin C,TRUE,Germany
+Perfect Bronzer,Fenty Beauty,Face Mask,Weekly,133.57,11086.31,? 5000+,4.4,4127,150ml,Dry,Female,Compact,Hyaluronic Acid,FALSE,Japan
+Ultra Moisturizer,Sisley,Powder,Weekly,104.91,8707.53,? 5000+,4,8876,100ml,Combination,Female,Bottle,Retinol,TRUE,UK
+Divine CC Cream,Juvia’s Place,Eye Shadow,Daily,101.88,8456.04,? 5000+,4.7,7196,50ml,Oily,Male,Bottle,Retinol,FALSE,Italy
+Ultra Setting Spray,NARS,Concealer,Occasional,34.2,2838.6,? 2000-? 4999,1.9,4799,150ml,Oily,Unisex,Bottle,Vitamin C,FALSE,Australia
+Divine Primer,ColourPop,Eyeliner,Occasional,96,7968,? 5000+,2.2,3557,150ml,Normal,Male,Spray,Salicylic Acid,TRUE,Germany
+Divine Exfoliator,Huda Beauty,Lipstick,Monthly,26.21,2175.43,? 2000-? 4999,4.9,4167,200ml,Sensitive,Unisex,Bottle,Shea Butter,TRUE,USA
+Perfect Blush,Tatcha,Setting Spray,Daily,104.06,8636.98,? 5000+,3.2,2802,250ml,Dry,Unisex,Compact,Shea Butter,FALSE,UK
+Perfect Highlighter,Kiehl’s,Cleanser,Occasional,131.95,10951.85,? 5000+,4,4860,150ml,Combination,Female,Stick,Salicylic Acid,FALSE,USA
+Super Cleanser,Huda Beauty,Bronzer,Monthly,90.45,7507.35,? 5000+,1.5,9690,150ml,Sensitive,Unisex,Tube,Salicylic Acid,TRUE,South Korea
+Ultra Face Oil,Tarte,Primer,Weekly,65.13,5405.79,? 5000+,2.9,2612,250ml,Sensitive,Male,Bottle,Hyaluronic Acid,FALSE,Australia
+Divine Lip Gloss,Glossier,Face Oil,Occasional,55.14,4576.62,? 2000-? 4999,3.8,9593,150ml,Sensitive,Male,Stick,Salicylic Acid,FALSE,France
+Perfect Blush,Make Up For Ever,Contour,Monthly,35.33,2932.39,? 2000-? 4999,3.4,4230,150ml,Normal,Unisex,Jar,Salicylic Acid,FALSE,South Korea
+Divine Foundation,Anastasia Beverly Hills,Mascara,Daily,145.37,12065.71,? 5000+,2.3,6045,50ml,Combination,Male,Jar,Retinol,TRUE,France
+Divine Cleanser,Fenty Beauty,Face Mask,Monthly,119.26,9898.58,? 5000+,4.6,9425,100ml,Sensitive,Male,Compact,Hyaluronic Acid,FALSE,Japan
+Perfect Eyeliner,E.l.f.,Makeup Remover,Occasional,148.69,12341.27,? 5000+,3.7,59,150ml,Combination,Unisex,Jar,Retinol,TRUE,Australia
+Super Serum,Hourglass,Foundation,Weekly,96.3,7992.9,? 5000+,3.2,7512,250ml,Normal,Male,Jar,Shea Butter,TRUE,Australia
+Divine Setting Spray,Pat McGrath Labs,Highlighter,Daily,105.54,8759.82,? 5000+,4.9,1098,150ml,Dry,Female,Spray,Glycerin,FALSE,Japan
+Magic Eye Shadow,Laura Mercier,Contour,Occasional,34.06,2826.98,? 2000-? 4999,3,4490,50ml,Oily,Unisex,Stick,Vitamin C,FALSE,Japan
+Ultra Exfoliator,Too Faced,Bronzer,Monthly,62.56,5192.48,? 5000+,2.3,3254,30ml,Combination,Female,Bottle,Retinol,FALSE,France
+Magic Lip Liner,Perricone MD,Lip Gloss,Daily,120.23,9979.09,? 5000+,1.6,3813,50ml,Oily,Male,Compact,Vitamin C,FALSE,Germany
+Super Makeup Remover,RMS Beauty,Eyeliner,Monthly,62.98,5227.34,? 5000+,3.3,1926,200ml,Dry,Female,Spray,Glycerin,TRUE,UK
+Perfect BB Cream,Sisley,Powder,Weekly,74.95,6220.85,? 5000+,1.9,1270,250ml,Dry,Unisex,Stick,Salicylic Acid,TRUE,France
+Magic BB Cream,Juvia’s Place,Highlighter,Occasional,46.66,3872.78,? 2000-? 4999,4.6,5398,200ml,Sensitive,Male,Spray,Glycerin,FALSE,Italy
+Super Lip Liner,ColourPop,Powder,Monthly,27.45,2278.35,? 2000-? 4999,1.2,9692,50ml,Oily,Female,Bottle,Glycerin,TRUE,Australia
+Ultra Lip Gloss,Urban Decay,Eye Shadow,Daily,134.54,11166.82,? 5000+,1,4973,100ml,Dry,Female,Spray,Hyaluronic Acid,FALSE,France
+Super Primer,Rare Beauty,Highlighter,Weekly,111.7,9271.1,? 5000+,1.7,9892,150ml,Combination,Unisex,Compact,Retinol,TRUE,USA
+Super Cleanser,Fenty Beauty,Makeup Remover,Monthly,148.76,12347.08,? 5000+,2.3,4487,30ml,Sensitive,Unisex,Spray,Vitamin C,FALSE,USA
+Divine Eyeliner,Fenty Beauty,Eye Shadow,Occasional,74.51,6184.33,? 5000+,4.6,4884,30ml,Oily,Male,Stick,Glycerin,FALSE,South Korea
+Super Contour,Becca,Cleanser,Monthly,63.79,5294.57,? 5000+,2,7155,30ml,Dry,Female,Jar,Vitamin C,TRUE,France
+Perfect Eyeliner,Patrick Ta,Bronzer,Daily,135.46,11243.18,? 5000+,4,5148,250ml,Dry,Female,Bottle,Shea Butter,FALSE,USA
+Divine Cleanser,Shiseido,Powder,Weekly,74.45,6179.35,? 5000+,4,69,30ml,Oily,Female,Spray,Shea Butter,FALSE,Australia
+Super Foundation,Rare Beauty,Concealer,Monthly,25.46,2113.18,? 2000-? 4999,2.8,6843,150ml,Dry,Male,Compact,Hyaluronic Acid,FALSE,South Korea
+Magic Makeup Remover,Kylie Cosmetics,Mascara,Occasional,58.41,4848.03,? 2000-? 4999,1.4,4149,200ml,Oily,Unisex,Jar,Salicylic Acid,FALSE,UK
+Perfect Face Mask,RMS Beauty,Blush,Weekly,142.53,11829.99,? 5000+,2.5,734,100ml,Oily,Unisex,Compact,Glycerin,FALSE,France
+Perfect Contour,Pat McGrath Labs,Serum,Occasional,99.2,8233.6,? 5000+,3.1,4405,30ml,Oily,Male,Tube,Aloe Vera,TRUE,Japan
+Divine CC Cream,Fenty Beauty,Mascara,Occasional,132.98,11037.34,? 5000+,1.4,7747,30ml,Dry,Unisex,Jar,Glycerin,TRUE,South Korea
+Perfect Lip Liner,Bite Beauty,Face Oil,Weekly,72.88,6049.04,? 5000+,1.1,3358,30ml,Sensitive,Female,Compact,Shea Butter,FALSE,Australia
+Ultra Moisturizer,Hourglass,Contour,Daily,79.42,6591.86,? 5000+,4.7,3975,100ml,Dry,Female,Bottle,Shea Butter,FALSE,France
+Magic Setting Spray,Drunk Elephant,Cleanser,Daily,70.15,5822.45,? 5000+,3,786,200ml,Dry,Unisex,Tube,Shea Butter,TRUE,Japan
+Magic CC Cream,Urban Decay,Contour,Weekly,111.62,9264.46,? 5000+,4.9,2705,50ml,Normal,Male,Compact,Retinol,FALSE,South Korea
+Divine Setting Spray,Laura Mercier,BB Cream,Monthly,45.83,3803.89,? 2000-? 4999,2.1,6947,50ml,Oily,Female,Jar,Salicylic Acid,FALSE,Japan
+Super Exfoliator,Hourglass,Exfoliator,Occasional,19.74,1638.42,? 1000-? 1999,1.3,5980,150ml,Normal,Unisex,Spray,Salicylic Acid,FALSE,South Korea
+Perfect Eye Shadow,Laura Mercier,Eyeliner,Weekly,112.67,9351.61,? 5000+,3.3,1492,200ml,Dry,Unisex,Spray,Aloe Vera,TRUE,Germany
+Super Highlighter,Tarte,Exfoliator,Occasional,148.7,12342.1,? 5000+,3.5,5380,100ml,Normal,Unisex,Stick,Retinol,FALSE,Australia
+Ultra Serum,Anastasia Beverly Hills,Concealer,Occasional,49.32,4093.56,? 2000-? 4999,2.5,3274,250ml,Dry,Female,Bottle,Salicylic Acid,TRUE,Australia
+Ultra Cleanser,Laura Mercier,CC Cream,Weekly,42.84,3555.72,? 2000-? 4999,1.1,4441,50ml,Sensitive,Male,Jar,Vitamin C,TRUE,South Korea
+Perfect Serum,E.l.f.,Concealer,Occasional,133.56,11085.48,? 5000+,1.3,7450,200ml,Normal,Male,Spray,Glycerin,FALSE,Australia
+Divine Cleanser,Becca,Face Mask,Occasional,49.67,4122.61,? 2000-? 4999,1.9,8956,30ml,Oily,Female,Jar,Hyaluronic Acid,FALSE,Germany
+Divine Primer,Tarte,Bronzer,Occasional,31.81,2640.23,? 2000-? 4999,3.1,6868,100ml,Sensitive,Male,Compact,Shea Butter,FALSE,Japan
+Super Eyeliner,E.l.f.,Primer,Occasional,28.72,2383.76,? 2000-? 4999,2.6,4597,200ml,Sensitive,Unisex,Stick,Aloe Vera,FALSE,Japan
+Super Blush,Yves Saint Laurent,Face Mask,Weekly,110.51,9172.33,? 5000+,4.2,2973,100ml,Normal,Male,Stick,Vitamin C,FALSE,UK
+Magic Primer,Bourjois,Contour,Occasional,142.17,11800.11,? 5000+,3.9,8901,50ml,Oily,Unisex,Stick,Salicylic Acid,FALSE,Italy
+Perfect Mascara,Rare Beauty,Exfoliator,Weekly,97.15,8063.45,? 5000+,1.2,764,100ml,Normal,Female,Spray,Salicylic Acid,TRUE,Australia
+Ultra Concealer,Perricone MD,Makeup Remover,Daily,110.12,9139.96,? 5000+,2.3,1532,200ml,Oily,Male,Compact,Shea Butter,FALSE,Germany
+Ultra Face Oil,Laura Mercier,Exfoliator,Monthly,13.9,1153.7,? 1000-? 1999,3.6,262,100ml,Dry,Male,Stick,Aloe Vera,TRUE,USA
+Magic Contour,Kylie Cosmetics,Powder,Occasional,107.38,8912.54,? 5000+,4.9,5290,50ml,Normal,Male,Spray,Hyaluronic Acid,FALSE,Australia
+Magic Mascara,Bourjois,Cleanser,Daily,97.75,8113.25,? 5000+,2.9,3341,30ml,Combination,Male,Compact,Vitamin C,FALSE,UK
+Super Eye Shadow,Bourjois,Eye Shadow,Daily,57.24,4750.92,? 2000-? 4999,2.5,7063,30ml,Combination,Female,Jar,Hyaluronic Acid,TRUE,Italy
+Ultra Eyeliner,Glossier,Lip Liner,Daily,94.09,7809.47,? 5000+,2.5,9321,100ml,Oily,Unisex,Spray,Shea Butter,TRUE,France
+Super BB Cream,Bobby Brown,Foundation,Occasional,22.93,1903.19,? 1000-? 1999,4,8824,200ml,Dry,Unisex,Stick,Vitamin C,FALSE,Germany
+Perfect Concealer,Becca,Lipstick,Daily,38.7,3212.1,? 2000-? 4999,3.5,1145,200ml,Oily,Male,Stick,Glycerin,TRUE,UK
+Magic Setting Spray,Farsali,Lip Liner,Daily,103.44,8585.52,? 5000+,4.5,7547,150ml,Combination,Female,Spray,Shea Butter,FALSE,Germany
+Divine Makeup Remover,Tatcha,Contour,Weekly,84.37,7002.71,? 5000+,2.4,3721,200ml,Dry,Unisex,Stick,Shea Butter,TRUE,France
+Super Bronzer,Anastasia Beverly Hills,Cleanser,Weekly,143.23,11888.09,? 5000+,4.8,2308,50ml,Normal,Unisex,Stick,Retinol,TRUE,Italy
+Magic Lipstick,RMS Beauty,Powder,Monthly,114.37,9492.71,? 5000+,2.8,9401,30ml,Normal,Male,Bottle,Retinol,FALSE,Italy
+Divine Contour,Morphe,Makeup Remover,Monthly,108.92,9040.36,? 5000+,3.6,8901,30ml,Combination,Unisex,Compact,Vitamin C,FALSE,Italy
+Ultra Blush,RMS Beauty,Lipstick,Occasional,15.36,1274.88,? 1000-? 1999,1.5,2461,150ml,Combination,Female,Bottle,Aloe Vera,TRUE,South Korea
+Divine Setting Spray,RMS Beauty,Powder,Weekly,144.46,11990.18,? 5000+,1.4,9314,30ml,Oily,Male,Stick,Hyaluronic Acid,FALSE,UK
+Divine Setting Spray,Huda Beauty,Face Mask,Occasional,53.25,4419.75,? 2000-? 4999,3.6,6115,250ml,Sensitive,Male,Spray,Hyaluronic Acid,FALSE,Germany
+Ultra Makeup Remover,Pat McGrath Labs,Serum,Occasional,39.87,3309.21,? 2000-? 4999,3,7793,200ml,Normal,Female,Spray,Hyaluronic Acid,TRUE,France
+Perfect Eyeliner,Sisley,Serum,Weekly,17.32,1437.56,? 1000-? 1999,2.6,1402,100ml,Oily,Female,Bottle,Glycerin,FALSE,Italy
+Super Mascara,Too Faced,Foundation,Weekly,104.76,8695.08,? 5000+,3.3,1435,100ml,Combination,Male,Bottle,Hyaluronic Acid,FALSE,UK
+Magic Makeup Remover,Too Faced,Blush,Monthly,34.46,2860.18,? 2000-? 4999,2,5485,150ml,Oily,Female,Jar,Retinol,TRUE,Italy
+Ultra Face Mask,Tatcha,Foundation,Monthly,132.75,11018.25,? 5000+,3.7,9541,50ml,Oily,Female,Stick,Aloe Vera,FALSE,Italy
+Perfect BB Cream,Fenty Beauty,Cleanser,Daily,86.04,7141.32,? 5000+,4.2,7546,150ml,Sensitive,Female,Compact,Shea Butter,TRUE,Germany
+Perfect BB Cream,Natasha Denona,Powder,Occasional,15.83,1313.89,? 1000-? 1999,3.5,7966,100ml,Oily,Female,Jar,Shea Butter,TRUE,Italy
+Magic Lipstick,Danessa Myricks,Bronzer,Monthly,15.17,1259.11,? 1000-? 1999,3.3,9458,100ml,Sensitive,Female,Stick,Salicylic Acid,FALSE,Australia
+Divine Concealer,Perricone MD,Primer,Occasional,114.25,9482.75,? 5000+,4.6,8534,150ml,Oily,Female,Tube,Vitamin C,TRUE,France
+Divine Exfoliator,Kylie Cosmetics,Face Mask,Occasional,72.78,6040.74,? 5000+,3.9,1857,30ml,Oily,Female,Tube,Retinol,TRUE,Germany
+Super Contour,Rare Beauty,Primer,Occasional,114.03,9464.49,? 5000+,1,9905,50ml,Normal,Female,Jar,Salicylic Acid,FALSE,Japan
+Divine Contour,Milk Makeup,Mascara,Daily,105.93,8792.19,? 5000+,1.7,5581,30ml,Dry,Male,Bottle,Vitamin C,FALSE,UK
+Ultra Foundation,Pat McGrath Labs,Setting Spray,Weekly,40.89,3393.87,? 2000-? 4999,3,7249,200ml,Dry,Female,Jar,Hyaluronic Acid,FALSE,South Korea
+Divine Face Mask,Clinique,Contour,Daily,141.48,11742.84,? 5000+,3.7,9189,150ml,Normal,Unisex,Bottle,Shea Butter,TRUE,Germany
+Divine Concealer,Anastasia Beverly Hills,Face Mask,Monthly,109.61,9097.63,? 5000+,1.7,506,250ml,Oily,Male,Tube,Glycerin,TRUE,Italy
+Super Exfoliator,Sisley,Moisturizer,Weekly,78.62,6525.46,? 5000+,2.7,4829,150ml,Normal,Male,Tube,Hyaluronic Acid,FALSE,Germany
+Divine BB Cream,KVD Beauty,Lip Liner,Occasional,101.67,8438.61,? 5000+,2.3,52,30ml,Oily,Unisex,Spray,Vitamin C,FALSE,UK
+Perfect Cleanser,Farsali,Bronzer,Monthly,85.31,7080.73,? 5000+,1.3,8316,30ml,Combination,Unisex,Jar,Glycerin,FALSE,UK
+Divine Exfoliator,Clinique,Makeup Remover,Weekly,76.5,6349.5,? 5000+,4.8,8962,150ml,Sensitive,Unisex,Stick,Shea Butter,FALSE,Italy
+Magic Contour,Natasha Denona,Face Mask,Daily,129.66,10761.78,? 5000+,3.3,7110,150ml,Normal,Female,Spray,Hyaluronic Acid,FALSE,Italy
+Super Lipstick,Shiseido,Concealer,Daily,42.77,3549.91,? 2000-? 4999,4.9,6165,250ml,Combination,Male,Stick,Shea Butter,TRUE,Japan
+Magic Eyeliner,Milk Makeup,Blush,Occasional,97.68,8107.44,? 5000+,1.3,7863,50ml,Oily,Female,Compact,Aloe Vera,TRUE,Italy
+Divine Setting Spray,Bobby Brown,Blush,Weekly,126.69,10515.27,? 5000+,4.8,9525,200ml,Oily,Unisex,Compact,Vitamin C,TRUE,France
+Magic Highlighter,IT Cosmetics,Lip Liner,Occasional,141.34,11731.22,? 5000+,4.9,9617,200ml,Oily,Female,Jar,Aloe Vera,TRUE,Japan
+Ultra Eye Shadow,NARS,Foundation,Monthly,136.12,11297.96,? 5000+,4.6,5489,100ml,Normal,Female,Jar,Shea Butter,FALSE,UK
+Magic Primer,Clinique,Blush,Occasional,48.08,3990.64,? 2000-? 4999,2.6,8445,200ml,Combination,Male,Stick,Shea Butter,FALSE,Italy
+Divine Lip Gloss,Rare Beauty,Face Oil,Occasional,149.9,12441.7,? 5000+,4.3,6185,200ml,Normal,Female,Compact,Hyaluronic Acid,FALSE,UK
+Super Lip Liner,Becca,Exfoliator,Monthly,89.22,7405.26,? 5000+,2.5,8595,30ml,Dry,Female,Compact,Vitamin C,FALSE,South Korea
+Divine Cleanser,KVD Beauty,BB Cream,Monthly,41.47,3442.01,? 2000-? 4999,4.3,108,30ml,Sensitive,Female,Tube,Shea Butter,FALSE,South Korea
+Super Face Mask,Shiseido,Setting Spray,Daily,43.51,3611.33,? 2000-? 4999,3.5,3246,50ml,Dry,Male,Compact,Glycerin,TRUE,USA
+Super Contour,NARS,Highlighter,Daily,70.22,5828.26,? 5000+,1.4,6921,100ml,Dry,Female,Stick,Vitamin C,TRUE,Germany
+Ultra Serum,Patrick Ta,Moisturizer,Weekly,108.06,8968.98,? 5000+,3.5,1467,150ml,Oily,Male,Spray,Retinol,TRUE,Germany
+Super Primer,Danessa Myricks,Primer,Weekly,148.83,12352.89,? 5000+,2.7,7034,50ml,Normal,Female,Spray,Aloe Vera,FALSE,Australia
+Divine Setting Spray,Natasha Denona,BB Cream,Weekly,22.51,1868.33,? 1000-? 1999,3.6,8061,100ml,Normal,Male,Bottle,Hyaluronic Acid,TRUE,France
+Divine Mascara,Sisley,Concealer,Occasional,107.14,8892.62,? 5000+,2.8,5333,30ml,Oily,Unisex,Stick,Shea Butter,FALSE,UK
+Divine Lip Gloss,Laura Mercier,Cleanser,Occasional,93.49,7759.67,? 5000+,1.7,1959,250ml,Sensitive,Female,Tube,Retinol,TRUE,Australia
+Super Blush,Sisley,Face Oil,Occasional,57.93,4808.19,? 2000-? 4999,3.2,7353,30ml,Combination,Unisex,Spray,Retinol,FALSE,Italy
+Magic Serum,Huda Beauty,Setting Spray,Occasional,129.56,10753.48,? 5000+,3.7,7580,150ml,Normal,Male,Jar,Vitamin C,FALSE,France
+Ultra Lip Gloss,Charlotte Tilbury,Contour,Weekly,39.63,3289.29,? 2000-? 4999,3.4,4162,50ml,Sensitive,Female,Compact,Salicylic Acid,TRUE,USA
+Divine Face Oil,Urban Decay,Exfoliator,Occasional,71.49,5933.67,? 5000+,2.8,770,50ml,Combination,Unisex,Tube,Shea Butter,TRUE,Japan
+Ultra Setting Spray,IT Cosmetics,Setting Spray,Daily,62.75,5208.25,? 5000+,3.1,2901,150ml,Sensitive,Female,Compact,Retinol,TRUE,France
+Ultra Lip Liner,Bobby Brown,Face Oil,Monthly,88.28,7327.24,? 5000+,3.1,159,50ml,Sensitive,Unisex,Stick,Vitamin C,FALSE,Japan
+Magic Cleanser,NARS,Face Oil,Daily,94.71,7860.93,? 5000+,3.9,5860,200ml,Combination,Female,Compact,Vitamin C,FALSE,Germany
+Magic Serum,Morphe,Powder,Occasional,63.46,5267.18,? 5000+,4.2,2493,150ml,Oily,Unisex,Jar,Retinol,TRUE,South Korea
+Ultra BB Cream,KVD Beauty,Makeup Remover,Weekly,117.39,9743.37,? 5000+,3.6,709,250ml,Combination,Male,Jar,Glycerin,FALSE,USA
+Magic Lipstick,Tatcha,Eye Shadow,Weekly,53.38,4430.54,? 2000-? 4999,1.7,2607,50ml,Combination,Unisex,Jar,Shea Butter,TRUE,Australia
+Ultra Exfoliator,Bite Beauty,Moisturizer,Daily,71.22,5911.26,? 5000+,1.5,6782,150ml,Dry,Male,Stick,Hyaluronic Acid,TRUE,South Korea
+Divine Serum,Charlotte Tilbury,Moisturizer,Monthly,26.05,2162.15,? 2000-? 4999,4.4,8170,250ml,Combination,Male,Tube,Retinol,TRUE,Italy
+Perfect Concealer,Kiehl’s,Bronzer,Weekly,136.41,11322.03,? 5000+,1.3,7205,200ml,Oily,Female,Bottle,Aloe Vera,FALSE,South Korea
+Super Powder,NARS,Contour,Daily,97.91,8126.53,? 5000+,2.2,7774,200ml,Oily,Male,Stick,Aloe Vera,FALSE,UK
+Divine Mascara,Bourjois,BB Cream,Occasional,148.59,12332.97,? 5000+,2,3949,250ml,Normal,Male,Bottle,Retinol,TRUE,Italy
+Ultra Face Oil,Tarte,Foundation,Daily,22.49,1866.67,? 1000-? 1999,3.5,9078,30ml,Sensitive,Male,Compact,Retinol,FALSE,Italy
+Perfect Lipstick,Bourjois,Concealer,Weekly,83.7,6947.1,? 5000+,1.5,7243,30ml,Oily,Unisex,Tube,Salicylic Acid,TRUE,Australia
+Divine Primer,Bite Beauty,Eyeliner,Daily,145.44,12071.52,? 5000+,2.1,2793,150ml,Sensitive,Unisex,Jar,Glycerin,TRUE,Japan
+Super Contour,Sisley,Concealer,Occasional,128.12,10633.96,? 5000+,2.9,2377,250ml,Combination,Unisex,Spray,Hyaluronic Acid,FALSE,Japan
+Magic Eye Shadow,Fenty Beauty,Serum,Monthly,122.23,10145.09,? 5000+,2.4,5600,30ml,Combination,Female,Bottle,Shea Butter,FALSE,South Korea
+Divine Highlighter,Farsali,Moisturizer,Weekly,119.67,9932.61,? 5000+,4.4,9166,150ml,Sensitive,Male,Tube,Retinol,TRUE,Italy
+Ultra Powder,Clinique,Foundation,Occasional,92.43,7671.69,? 5000+,1.7,2230,250ml,Combination,Male,Jar,Vitamin C,FALSE,Australia
+Ultra Powder,IT Cosmetics,Exfoliator,Monthly,69.14,5738.62,? 5000+,4.6,6584,200ml,Combination,Male,Spray,Hyaluronic Acid,TRUE,USA
+Ultra Powder,Bite Beauty,Lip Gloss,Monthly,29.6,2456.8,? 2000-? 4999,3.4,8832,50ml,Sensitive,Female,Jar,Glycerin,FALSE,Japan
+Divine Primer,ColourPop,CC Cream,Daily,67.61,5611.63,? 5000+,2.4,425,250ml,Sensitive,Male,Spray,Retinol,TRUE,USA
+Perfect Cleanser,Juvia’s Place,Moisturizer,Daily,86.18,7152.94,? 5000+,4.9,3436,150ml,Normal,Female,Spray,Glycerin,FALSE,Australia
+Super Makeup Remover,Milk Makeup,Contour,Daily,55.52,4608.16,? 2000-? 4999,1.2,5117,100ml,Dry,Male,Tube,Glycerin,TRUE,USA
+Perfect Setting Spray,Pat McGrath Labs,Highlighter,Weekly,142.14,11797.62,? 5000+,3.3,4548,150ml,Normal,Female,Compact,Shea Butter,FALSE,Germany
+Magic Eyeliner,Shiseido,CC Cream,Weekly,149.16,12380.28,? 5000+,4.4,6158,50ml,Sensitive,Female,Jar,Shea Butter,TRUE,USA
+Divine Cleanser,Sisley,Cleanser,Occasional,52.89,4389.87,? 2000-? 4999,3,9595,150ml,Sensitive,Female,Stick,Aloe Vera,FALSE,Australia
+Ultra Powder,Patrick Ta,Cleanser,Weekly,94.96,7881.68,? 5000+,1,9200,30ml,Combination,Unisex,Stick,Retinol,TRUE,Australia
+Divine Lip Gloss,Farsali,Face Oil,Monthly,143.49,11909.67,? 5000+,2.6,8066,100ml,Sensitive,Male,Stick,Vitamin C,TRUE,UK
+Perfect Lip Liner,Huda Beauty,Lip Gloss,Weekly,62.28,5169.24,? 5000+,3.7,7809,150ml,Dry,Male,Jar,Glycerin,FALSE,UK
+Perfect Eye Shadow,Natasha Denona,CC Cream,Daily,149.85,12437.55,? 5000+,1.8,7547,200ml,Combination,Female,Bottle,Shea Butter,TRUE,USA
+Super Lip Gloss,Patrick Ta,Bronzer,Weekly,83.63,6941.29,? 5000+,4.8,3968,30ml,Sensitive,Male,Spray,Aloe Vera,FALSE,UK
+Divine Highlighter,Bourjois,Mascara,Occasional,51.65,4286.95,? 2000-? 4999,2.1,3815,250ml,Dry,Female,Bottle,Shea Butter,TRUE,Australia
+Magic Makeup Remover,Too Faced,Makeup Remover,Monthly,65.46,5433.18,? 5000+,2.5,1441,200ml,Oily,Male,Jar,Aloe Vera,FALSE,USA
+Perfect Cleanser,Ilia Beauty,Moisturizer,Occasional,47.92,3977.36,? 2000-? 4999,3.9,8471,100ml,Normal,Female,Compact,Aloe Vera,TRUE,Italy
+Ultra Highlighter,Shiseido,Primer,Daily,71.25,5913.75,? 5000+,4,5749,150ml,Oily,Female,Bottle,Shea Butter,FALSE,France
+Ultra Lipstick,NARS,Powder,Monthly,73.09,6066.47,? 5000+,4.8,1574,30ml,Dry,Unisex,Spray,Vitamin C,TRUE,Germany
+Super Setting Spray,Farsali,Exfoliator,Weekly,45.01,3735.83,? 2000-? 4999,4.3,7285,150ml,Dry,Female,Jar,Aloe Vera,FALSE,UK
+Magic Powder,Kylie Cosmetics,Mascara,Daily,127.22,10559.26,? 5000+,3.1,9065,200ml,Combination,Female,Spray,Hyaluronic Acid,FALSE,Japan
+Perfect Setting Spray,Sisley,Face Mask,Occasional,62.17,5160.11,? 5000+,4.9,4328,50ml,Dry,Unisex,Jar,Glycerin,FALSE,Germany
+Perfect Moisturizer,Rare Beauty,Eye Shadow,Daily,46.09,3825.47,? 2000-? 4999,2.4,7298,250ml,Dry,Unisex,Tube,Retinol,FALSE,USA
+Super Cleanser,Becca,Powder,Daily,132.84,11025.72,? 5000+,2.1,4276,50ml,Dry,Unisex,Bottle,Hyaluronic Acid,TRUE,France
+Perfect Contour,Farsali,Cleanser,Occasional,70.92,5886.36,? 5000+,2,5971,200ml,Dry,Unisex,Tube,Glycerin,TRUE,France
+Divine Setting Spray,Bite Beauty,Serum,Daily,46.21,3835.43,? 2000-? 4999,4.5,8829,50ml,Dry,Female,Spray,Hyaluronic Acid,TRUE,Germany
+Super Setting Spray,Ilia Beauty,CC Cream,Occasional,73.99,6141.17,? 5000+,2.2,7777,150ml,Normal,Unisex,Jar,Shea Butter,TRUE,Japan
+Magic Lip Gloss,Kylie Cosmetics,Blush,Occasional,47.86,3972.38,? 2000-? 4999,1.4,7664,50ml,Normal,Female,Bottle,Vitamin C,TRUE,South Korea
+Perfect Highlighter,Milk Makeup,Primer,Daily,103.84,8618.72,? 5000+,3.3,1206,200ml,Oily,Female,Stick,Hyaluronic Acid,FALSE,USA
+Perfect Concealer,Juvia’s Place,Moisturizer,Monthly,40.17,3334.11,? 2000-? 4999,2.1,6895,150ml,Combination,Female,Tube,Salicylic Acid,TRUE,Australia
+Magic Lip Liner,RMS Beauty,Contour,Monthly,43.28,3592.24,? 2000-? 4999,3.4,1567,30ml,Normal,Female,Bottle,Vitamin C,TRUE,Australia
+Magic Powder,Becca,Concealer,Occasional,108.74,9025.42,? 5000+,4,5921,30ml,Sensitive,Female,Stick,Aloe Vera,FALSE,UK
+Ultra Lip Gloss,Kiehl’s,Eye Shadow,Weekly,78.36,6503.88,? 5000+,1.9,3534,30ml,Normal,Male,Tube,Aloe Vera,FALSE,USA
+Ultra Exfoliator,Laura Mercier,Makeup Remover,Daily,46.74,3879.42,? 2000-? 4999,1.2,6838,200ml,Sensitive,Female,Jar,Shea Butter,TRUE,USA
+Super BB Cream,RMS Beauty,Moisturizer,Weekly,97.76,8114.08,? 5000+,1.9,7701,150ml,Combination,Male,Spray,Glycerin,TRUE,Germany
+Super Eyeliner,Charlotte Tilbury,Concealer,Weekly,137.54,11415.82,? 5000+,1.9,2124,50ml,Combination,Male,Bottle,Glycerin,TRUE,Australia
+Ultra Lip Liner,Morphe,Primer,Occasional,92.26,7657.58,? 5000+,1.3,9864,200ml,Dry,Female,Bottle,Hyaluronic Acid,TRUE,USA
+Divine Concealer,Tarte,Lipstick,Monthly,79.18,6571.94,? 5000+,1,7201,150ml,Combination,Unisex,Compact,Salicylic Acid,FALSE,Italy
+Perfect Mascara,ColourPop,Blush,Weekly,83.29,6913.07,? 5000+,2.3,4336,150ml,Dry,Unisex,Compact,Salicylic Acid,FALSE,Japan
+Ultra Primer,Becca,Foundation,Monthly,64.4,5345.2,? 5000+,4,6745,50ml,Dry,Male,Bottle,Hyaluronic Acid,TRUE,USA
+Perfect Exfoliator,E.l.f.,Face Oil,Monthly,133.83,11107.89,? 5000+,2.5,2589,100ml,Dry,Male,Jar,Shea Butter,FALSE,USA
+Ultra Eyeliner,Bobby Brown,Eyeliner,Monthly,11.24,932.92,? 500-? 999,3.1,8830,50ml,Sensitive,Female,Spray,Glycerin,FALSE,UK
+Super Eye Shadow,Patrick Ta,Mascara,Daily,23.43,1944.69,? 1000-? 1999,4.8,5322,250ml,Dry,Unisex,Spray,Salicylic Acid,FALSE,UK
+Magic Mascara,Urban Decay,BB Cream,Weekly,57.18,4745.94,? 2000-? 4999,2.1,1421,100ml,Oily,Unisex,Stick,Glycerin,TRUE,UK
+Divine Primer,Kiehl’s,Serum,Weekly,102.88,8539.04,? 5000+,4.6,9311,50ml,Oily,Male,Stick,Hyaluronic Acid,FALSE,USA
+Perfect Concealer,Becca,Powder,Monthly,142.44,11822.52,? 5000+,4.2,451,100ml,Combination,Male,Spray,Hyaluronic Acid,FALSE,USA
+Perfect Lip Liner,Laura Mercier,Concealer,Monthly,39.89,3310.87,? 2000-? 4999,4.6,3914,200ml,Normal,Male,Stick,Aloe Vera,FALSE,South Korea
+Super Exfoliator,Drunk Elephant,Lip Liner,Monthly,23.98,1990.34,? 1000-? 1999,1.5,8320,150ml,Combination,Female,Compact,Salicylic Acid,FALSE,Japan
+Super Eyeliner,KVD Beauty,Face Mask,Occasional,112.59,9344.97,? 5000+,4.7,7668,200ml,Oily,Female,Bottle,Vitamin C,FALSE,Italy
+Super Makeup Remover,Anastasia Beverly Hills,Exfoliator,Daily,148.49,12324.67,? 5000+,1.1,3368,100ml,Dry,Unisex,Spray,Retinol,FALSE,France
+Perfect Eye Shadow,Glossier,BB Cream,Monthly,33.77,2802.91,? 2000-? 4999,4.3,442,30ml,Combination,Unisex,Jar,Shea Butter,TRUE,South Korea
+Ultra Cleanser,Ilia Beauty,Face Oil,Daily,27.29,2265.07,? 2000-? 4999,3.5,6783,30ml,Oily,Unisex,Tube,Hyaluronic Acid,FALSE,France
+Perfect Lip Liner,Charlotte Tilbury,Face Oil,Monthly,147.41,12235.03,? 5000+,4.5,2448,30ml,Oily,Female,Stick,Retinol,TRUE,France
+Magic Setting Spray,Huda Beauty,Bronzer,Occasional,45.24,3754.92,? 2000-? 4999,1.6,9014,150ml,Sensitive,Female,Tube,Vitamin C,FALSE,Australia
+Perfect Mascara,Perricone MD,Contour,Daily,13.42,1113.86,? 1000-? 1999,1.3,6389,50ml,Sensitive,Female,Jar,Glycerin,TRUE,Australia
+Magic Serum,Tatcha,BB Cream,Occasional,44.25,3672.75,? 2000-? 4999,3.6,7779,200ml,Sensitive,Male,Jar,Shea Butter,FALSE,Japan
+Magic Highlighter,Too Faced,Face Oil,Weekly,100.75,8362.25,? 5000+,2,270,250ml,Sensitive,Female,Bottle,Salicylic Acid,TRUE,South Korea
+Divine Moisturizer,E.l.f.,Highlighter,Weekly,40.73,3380.59,? 2000-? 4999,2.9,4891,200ml,Dry,Female,Compact,Shea Butter,TRUE,Italy
+Magic Contour,Juvia’s Place,Highlighter,Daily,82.79,6871.57,? 5000+,2.2,2172,30ml,Normal,Female,Bottle,Salicylic Acid,FALSE,Australia
+Super Concealer,Milk Makeup,Concealer,Occasional,129.35,10736.05,? 5000+,4.8,2964,100ml,Combination,Unisex,Tube,Shea Butter,TRUE,UK
+Magic Lipstick,RMS Beauty,Mascara,Weekly,76.05,6312.15,? 5000+,1.4,9536,200ml,Normal,Unisex,Compact,Hyaluronic Acid,FALSE,Australia
+Divine CC Cream,Bobby Brown,Cleanser,Daily,123.79,10274.57,? 5000+,2,8183,250ml,Sensitive,Unisex,Stick,Salicylic Acid,TRUE,Italy
+Ultra Lipstick,Bobby Brown,Moisturizer,Daily,113.13,9389.79,? 5000+,3.6,138,200ml,Sensitive,Female,Jar,Retinol,TRUE,Germany
+Perfect Setting Spray,Pat McGrath Labs,Highlighter,Weekly,27.41,2275.03,? 2000-? 4999,1.6,6213,100ml,Oily,Male,Jar,Salicylic Acid,FALSE,USA
+Ultra Eyeliner,Huda Beauty,Eyeliner,Weekly,89.35,7416.05,? 5000+,2.1,7837,100ml,Oily,Female,Bottle,Vitamin C,FALSE,Australia
+Magic Face Oil,Laura Mercier,Face Oil,Daily,108.45,9001.35,? 5000+,4.9,7641,200ml,Sensitive,Female,Spray,Salicylic Acid,FALSE,Australia
+Ultra CC Cream,Bite Beauty,Makeup Remover,Daily,55.75,4627.25,? 2000-? 4999,3.6,6536,100ml,Dry,Male,Stick,Salicylic Acid,FALSE,Italy
+Super Face Oil,KVD Beauty,Bronzer,Weekly,148.58,12332.14,? 5000+,2.8,93,250ml,Normal,Unisex,Jar,Glycerin,FALSE,France
+Ultra Blush,Kiehl’s,Contour,Weekly,115.69,9602.27,? 5000+,2.2,4621,150ml,Oily,Unisex,Stick,Hyaluronic Acid,TRUE,USA
+Super Face Mask,Too Faced,Concealer,Occasional,71.83,5961.89,? 5000+,1.8,870,200ml,Oily,Male,Tube,Hyaluronic Acid,TRUE,France
+Divine Cleanser,KVD Beauty,Exfoliator,Weekly,48.37,4014.71,? 2000-? 4999,2.8,5551,250ml,Combination,Female,Stick,Hyaluronic Acid,TRUE,UK
+Super Highlighter,Rare Beauty,BB Cream,Monthly,130.52,10833.16,? 5000+,1.3,662,250ml,Combination,Female,Spray,Vitamin C,TRUE,South Korea
+Perfect Mascara,Perricone MD,Cleanser,Monthly,24.44,2028.52,? 2000-? 4999,2.6,5826,200ml,Dry,Unisex,Spray,Vitamin C,FALSE,South Korea
+Ultra Eyeliner,Kiehl’s,Lip Gloss,Monthly,136.35,11317.05,? 5000+,2.1,9142,250ml,Normal,Unisex,Jar,Aloe Vera,FALSE,Germany
+Super Face Oil,Kiehl’s,Lip Gloss,Monthly,21.42,1777.86,? 1000-? 1999,4.3,461,50ml,Combination,Unisex,Stick,Salicylic Acid,FALSE,Italy
+Divine Primer,Hourglass,Face Oil,Daily,18.3,1518.9,? 1000-? 1999,1.5,7630,250ml,Combination,Unisex,Compact,Retinol,TRUE,Italy
+Perfect BB Cream,Patrick Ta,Mascara,Occasional,53.85,4469.55,? 2000-? 4999,1.7,5979,30ml,Normal,Unisex,Stick,Aloe Vera,TRUE,South Korea
+Perfect Lip Liner,Hourglass,Setting Spray,Weekly,51.03,4235.49,? 2000-? 4999,4,3838,150ml,Dry,Unisex,Jar,Hyaluronic Acid,TRUE,Germany
+Divine Setting Spray,Juvia’s Place,Serum,Occasional,15.99,1327.17,? 1000-? 1999,3.3,6559,200ml,Combination,Female,Compact,Glycerin,FALSE,Australia
+Magic Lip Liner,NARS,CC Cream,Weekly,100.05,8304.15,? 5000+,1.1,743,50ml,Dry,Male,Spray,Hyaluronic Acid,FALSE,Germany
+Super Mascara,Hourglass,Lip Gloss,Occasional,95.4,7918.2,? 5000+,4,2192,150ml,Oily,Male,Bottle,Glycerin,FALSE,South Korea
+Ultra Cleanser,NARS,Powder,Occasional,52.06,4320.98,? 2000-? 4999,3.7,8047,50ml,Combination,Female,Tube,Aloe Vera,FALSE,Japan
+Magic Highlighter,Charlotte Tilbury,Mascara,Daily,110.71,9188.93,? 5000+,2.2,5384,50ml,Dry,Unisex,Compact,Retinol,FALSE,Australia
+Perfect Foundation,Fenty Beauty,Moisturizer,Occasional,31.89,2646.87,? 2000-? 4999,3.2,6463,250ml,Normal,Female,Spray,Salicylic Acid,FALSE,Germany
+Divine Cleanser,Tarte,Bronzer,Monthly,58.92,4890.36,? 2000-? 4999,4.2,3820,30ml,Combination,Unisex,Tube,Glycerin,FALSE,UK
+Super Highlighter,Pat McGrath Labs,Exfoliator,Daily,54.65,4535.95,? 2000-? 4999,4.9,7666,200ml,Oily,Female,Tube,Glycerin,FALSE,UK
+Perfect Highlighter,Perricone MD,Cleanser,Daily,148.17,12298.11,? 5000+,2,6541,50ml,Combination,Unisex,Bottle,Hyaluronic Acid,TRUE,South Korea
+Perfect Lip Gloss,Ilia Beauty,Foundation,Monthly,119.22,9895.26,? 5000+,2.8,8082,250ml,Normal,Unisex,Stick,Hyaluronic Acid,TRUE,France
+Divine CC Cream,Tarte,Eye Shadow,Daily,143.59,11917.97,? 5000+,1.2,9635,50ml,Combination,Female,Jar,Shea Butter,FALSE,South Korea
+Divine Eye Shadow,ColourPop,Lip Gloss,Occasional,116.47,9667.01,? 5000+,3.6,9048,200ml,Combination,Female,Bottle,Retinol,TRUE,UK
+Ultra Eye Shadow,Kiehl’s,Blush,Weekly,35.66,2959.78,? 2000-? 4999,2.7,3081,100ml,Normal,Male,Jar,Glycerin,FALSE,Italy
+Perfect Primer,Juvia’s Place,Mascara,Weekly,37.4,3104.2,? 2000-? 4999,2.6,5029,250ml,Sensitive,Female,Bottle,Retinol,FALSE,Germany
+Super Contour,Glossier,Makeup Remover,Occasional,144.29,11976.07,? 5000+,3,1718,200ml,Combination,Male,Compact,Vitamin C,FALSE,USA
+Perfect Contour,Sisley,Blush,Weekly,104.34,8660.22,? 5000+,1.9,401,30ml,Sensitive,Male,Jar,Shea Butter,FALSE,Australia
+Magic Cleanser,Anastasia Beverly Hills,Concealer,Monthly,84.07,6977.81,? 5000+,3.8,3362,100ml,Dry,Female,Spray,Shea Butter,TRUE,South Korea
+Ultra Mascara,Tatcha,Bronzer,Weekly,104.9,8706.7,? 5000+,4.5,6379,100ml,Normal,Female,Tube,Shea Butter,FALSE,USA
+Super BB Cream,Shiseido,Concealer,Daily,131.63,10925.29,? 5000+,3.6,9990,150ml,Dry,Female,Spray,Shea Butter,FALSE,South Korea
+Super Setting Spray,Perricone MD,Foundation,Occasional,114.6,9511.8,? 5000+,2.4,991,200ml,Normal,Unisex,Jar,Salicylic Acid,TRUE,South Korea
+Perfect Lipstick,Tarte,Face Mask,Monthly,40.81,3387.23,? 2000-? 4999,3.8,8723,100ml,Combination,Unisex,Tube,Hyaluronic Acid,FALSE,Italy
+Ultra Lipstick,Huda Beauty,Bronzer,Weekly,11.44,949.52,? 500-? 999,1.8,3305,250ml,Normal,Male,Jar,Salicylic Acid,TRUE,Germany
+Magic Eye Shadow,KVD Beauty,CC Cream,Weekly,127.76,10604.08,? 5000+,2.3,8587,100ml,Normal,Female,Stick,Hyaluronic Acid,FALSE,Australia
+Ultra Blush,IT Cosmetics,Lipstick,Occasional,76.92,6384.36,? 5000+,1.3,9889,250ml,Dry,Male,Jar,Shea Butter,TRUE,South Korea
+Ultra Blush,E.l.f.,Eye Shadow,Monthly,120.91,10035.53,? 5000+,3.2,5159,50ml,Dry,Unisex,Spray,Vitamin C,TRUE,UK
+Super Primer,Farsali,Lipstick,Daily,67.32,5587.56,? 5000+,1.5,6102,100ml,Combination,Female,Spray,Vitamin C,TRUE,France
+Ultra BB Cream,Kylie Cosmetics,Contour,Weekly,87.39,7253.37,? 5000+,2.6,4846,30ml,Dry,Male,Bottle,Salicylic Acid,FALSE,USA
+Super Face Mask,Charlotte Tilbury,Cleanser,Daily,85.83,7123.89,? 5000+,4.6,8613,50ml,Dry,Male,Compact,Salicylic Acid,TRUE,Japan
+Perfect Powder,Shiseido,Highlighter,Weekly,47.15,3913.45,? 2000-? 4999,4.1,6406,100ml,Combination,Unisex,Bottle,Vitamin C,FALSE,USA
+Divine Bronzer,Farsali,Foundation,Occasional,103,8549,? 5000+,5,9904,30ml,Dry,Unisex,Stick,Vitamin C,TRUE,Australia
+Magic Setting Spray,Clinique,Serum,Occasional,113.65,9432.95,? 5000+,2.3,3028,50ml,Normal,Unisex,Stick,Retinol,TRUE,Australia
+Ultra Makeup Remover,Anastasia Beverly Hills,Blush,Occasional,96.37,7998.71,? 5000+,2.2,776,50ml,Dry,Male,Tube,Salicylic Acid,FALSE,Italy
+Super BB Cream,Bobby Brown,Eyeliner,Weekly,70.72,5869.76,? 5000+,1.6,8753,250ml,Combination,Unisex,Spray,Glycerin,TRUE,USA
+Divine Primer,E.l.f.,Concealer,Monthly,114.3,9486.9,? 5000+,2.7,3174,200ml,Oily,Unisex,Bottle,Retinol,FALSE,Italy
+Magic Blush,Kylie Cosmetics,Highlighter,Occasional,55.93,4642.19,? 2000-? 4999,3.3,8919,250ml,Dry,Female,Compact,Hyaluronic Acid,FALSE,Australia
+Divine Lip Gloss,Kylie Cosmetics,Foundation,Monthly,134.96,11201.68,? 5000+,4.7,5283,200ml,Dry,Male,Tube,Aloe Vera,FALSE,UK
+Ultra Bronzer,Juvia’s Place,Lip Liner,Occasional,43.32,3595.56,? 2000-? 4999,1.7,1448,30ml,Sensitive,Female,Stick,Hyaluronic Acid,FALSE,South Korea
+Magic Bronzer,Bobby Brown,Moisturizer,Weekly,40.31,3345.73,? 2000-? 4999,4.9,7779,30ml,Oily,Female,Stick,Glycerin,TRUE,USA
+Magic Mascara,Farsali,Lipstick,Occasional,31.57,2620.31,? 2000-? 4999,4,6269,250ml,Oily,Female,Jar,Hyaluronic Acid,TRUE,Japan
+Magic Blush,Kylie Cosmetics,Contour,Occasional,96.34,7996.22,? 5000+,3.9,8488,150ml,Oily,Female,Jar,Shea Butter,TRUE,Australia
+Perfect Serum,Make Up For Ever,Primer,Monthly,101.91,8458.53,? 5000+,1.9,4422,30ml,Combination,Male,Compact,Retinol,TRUE,USA
+Divine Mascara,Make Up For Ever,Face Oil,Occasional,10.2,846.6,? 500-? 999,1.8,7814,100ml,Combination,Unisex,Tube,Shea Butter,TRUE,Italy
+Super Lip Gloss,Drunk Elephant,Primer,Weekly,63.5,5270.5,? 5000+,3.2,4547,250ml,Dry,Female,Stick,Shea Butter,TRUE,Japan
+Perfect Eye Shadow,Bobby Brown,Eyeliner,Daily,119.63,9929.29,? 5000+,2.2,3089,250ml,Normal,Male,Bottle,Hyaluronic Acid,FALSE,USA
+Divine Highlighter,Yves Saint Laurent,BB Cream,Daily,147.67,12256.61,? 5000+,1,9889,150ml,Sensitive,Female,Stick,Glycerin,TRUE,Japan
+Ultra Serum,Juvia’s Place,Eyeliner,Monthly,70.24,5829.92,? 5000+,2.4,5240,150ml,Sensitive,Unisex,Spray,Shea Butter,TRUE,USA
+Super Blush,Becca,Face Oil,Daily,86.98,7219.34,? 5000+,1.8,8258,50ml,Dry,Unisex,Tube,Glycerin,FALSE,USA
+Super Lip Liner,Becca,CC Cream,Daily,145.28,12058.24,? 5000+,4.7,766,30ml,Oily,Female,Spray,Retinol,TRUE,Italy
+Super Setting Spray,Milk Makeup,Eye Shadow,Occasional,63.09,5236.47,? 5000+,1.3,8611,100ml,Dry,Unisex,Stick,Aloe Vera,TRUE,France
+Divine BB Cream,Shiseido,Primer,Weekly,86.62,7189.46,? 5000+,4.3,6736,50ml,Combination,Unisex,Bottle,Retinol,FALSE,Germany
+Super Face Oil,Hourglass,Powder,Occasional,107.2,8897.6,? 5000+,4.6,9835,100ml,Oily,Male,Bottle,Salicylic Acid,TRUE,UK
+Super Contour,Kylie Cosmetics,Concealer,Daily,107.24,8900.92,? 5000+,4.4,3865,150ml,Oily,Female,Compact,Glycerin,FALSE,South Korea
+Super Bronzer,Huda Beauty,Mascara,Occasional,86.57,7185.31,? 5000+,1.2,5072,200ml,Oily,Female,Bottle,Glycerin,TRUE,Italy
+Divine Eye Shadow,Bite Beauty,Serum,Monthly,106.8,8864.4,? 5000+,3.5,8552,200ml,Sensitive,Unisex,Compact,Retinol,TRUE,France
+Divine BB Cream,Clinique,Lip Liner,Occasional,57.84,4800.72,? 2000-? 4999,4.3,9804,30ml,Sensitive,Female,Tube,Hyaluronic Acid,TRUE,Italy
+Divine Lipstick,NARS,Cleanser,Weekly,79.2,6573.6,? 5000+,4.5,7625,30ml,Dry,Male,Tube,Glycerin,TRUE,Japan
+Super Face Oil,NARS,Powder,Occasional,95.98,7966.34,? 5000+,1.3,8285,100ml,Oily,Unisex,Bottle,Retinol,FALSE,Germany
+Divine Primer,Kylie Cosmetics,Face Oil,Weekly,91.97,7633.51,? 5000+,4.5,4038,50ml,Oily,Unisex,Stick,Glycerin,TRUE,Italy
+Divine CC Cream,Patrick Ta,Mascara,Occasional,126.27,10480.41,? 5000+,1.5,5729,250ml,Normal,Male,Tube,Glycerin,FALSE,Germany
+Magic Mascara,Make Up For Ever,Mascara,Weekly,148.03,12286.49,? 5000+,1.8,855,50ml,Sensitive,Female,Bottle,Salicylic Acid,FALSE,Germany
+Magic Moisturizer,RMS Beauty,Serum,Daily,18.16,1507.28,? 1000-? 1999,3.5,7572,50ml,Dry,Male,Bottle,Shea Butter,FALSE,Australia
+Ultra BB Cream,RMS Beauty,Face Oil,Monthly,148.16,12297.28,? 5000+,2.9,4420,50ml,Combination,Unisex,Spray,Glycerin,TRUE,Italy
+Divine Mascara,Bobby Brown,Highlighter,Monthly,68.59,5692.97,? 5000+,3.3,3530,100ml,Oily,Female,Stick,Aloe Vera,FALSE,USA
+Magic Powder,Juvia’s Place,Concealer,Weekly,101.28,8406.24,? 5000+,4.2,6529,50ml,Dry,Male,Jar,Aloe Vera,TRUE,France
+Magic BB Cream,Fenty Beauty,Contour,Monthly,85.46,7093.18,? 5000+,3.7,5907,100ml,Oily,Unisex,Jar,Retinol,TRUE,South Korea
+Super Mascara,Morphe,Eyeliner,Monthly,108.6,9013.8,? 5000+,2.7,4371,50ml,Dry,Male,Stick,Glycerin,FALSE,Italy
+Magic Exfoliator,Kylie Cosmetics,Foundation,Occasional,33.72,2798.76,? 2000-? 4999,4.4,1242,200ml,Sensitive,Male,Compact,Glycerin,FALSE,Italy
+Ultra BB Cream,Becca,Lipstick,Monthly,17.88,1484.04,? 1000-? 1999,2.8,1262,30ml,Sensitive,Unisex,Stick,Salicylic Acid,TRUE,France
+Ultra Eyeliner,Fenty Beauty,Eye Shadow,Monthly,57.37,4761.71,? 2000-? 4999,4.6,3254,30ml,Combination,Unisex,Bottle,Aloe Vera,FALSE,France
+Magic Face Mask,Yves Saint Laurent,Cleanser,Monthly,90.53,7513.99,? 5000+,2.6,2864,150ml,Combination,Male,Bottle,Hyaluronic Acid,TRUE,Australia
+Divine Primer,IT Cosmetics,Face Oil,Monthly,141.54,11747.82,? 5000+,4.7,1433,150ml,Combination,Unisex,Tube,Salicylic Acid,TRUE,France
+Super Blush,Natasha Denona,Eye Shadow,Monthly,54.79,4547.57,? 2000-? 4999,1.1,7425,50ml,Normal,Unisex,Compact,Hyaluronic Acid,TRUE,Germany
+Ultra Concealer,Natasha Denona,Moisturizer,Monthly,51.94,4311.02,? 2000-? 4999,1.5,2735,50ml,Normal,Unisex,Stick,Retinol,FALSE,South Korea
+Perfect Face Oil,E.l.f.,Foundation,Daily,74.3,6166.9,? 5000+,1.7,9875,30ml,Oily,Unisex,Spray,Vitamin C,TRUE,Australia
+Ultra Moisturizer,RMS Beauty,Lip Gloss,Daily,22.41,1860.03,? 1000-? 1999,4,7505,150ml,Normal,Female,Tube,Retinol,FALSE,Australia
+Ultra Foundation,Kylie Cosmetics,Blush,Occasional,115.5,9586.5,? 5000+,1.5,6391,50ml,Oily,Female,Bottle,Aloe Vera,TRUE,Australia
+Divine Lipstick,Huda Beauty,Foundation,Daily,72.31,6001.73,? 5000+,2.7,6582,200ml,Oily,Unisex,Stick,Glycerin,FALSE,Italy
+Perfect Concealer,Farsali,Eyeliner,Daily,116.87,9700.21,? 5000+,4,774,100ml,Dry,Female,Stick,Shea Butter,FALSE,France
+Perfect Lip Liner,Morphe,Lipstick,Monthly,23.24,1928.92,? 1000-? 1999,2.9,7651,150ml,Normal,Female,Tube,Hyaluronic Acid,FALSE,Japan
+Ultra Setting Spray,E.l.f.,Foundation,Occasional,52.39,4348.37,? 2000-? 4999,2.8,1733,200ml,Oily,Unisex,Spray,Salicylic Acid,TRUE,South Korea
+Magic Cleanser,Juvia’s Place,Lipstick,Occasional,77.73,6451.59,? 5000+,4.3,6990,30ml,Normal,Female,Compact,Vitamin C,FALSE,Australia
+Ultra Contour,RMS Beauty,Face Mask,Occasional,11.07,918.81,? 500-? 999,2.6,6608,250ml,Normal,Female,Compact,Glycerin,TRUE,France
+Super Serum,Huda Beauty,Lipstick,Monthly,79.14,6568.62,? 5000+,4.6,4266,200ml,Sensitive,Female,Jar,Shea Butter,FALSE,USA
+Magic Lip Liner,NARS,Cleanser,Monthly,37.65,3124.95,? 2000-? 4999,3.1,4615,50ml,Sensitive,Unisex,Spray,Vitamin C,TRUE,South Korea
+Perfect Makeup Remover,Shiseido,CC Cream,Monthly,31.52,2616.16,? 2000-? 4999,1.5,1882,250ml,Normal,Male,Compact,Salicylic Acid,FALSE,USA
+Perfect Concealer,Tatcha,Face Mask,Occasional,85.74,7116.42,? 5000+,2.8,9124,200ml,Combination,Unisex,Compact,Vitamin C,FALSE,Australia
+Divine Foundation,Bite Beauty,Bronzer,Daily,32.99,2738.17,? 2000-? 4999,4.4,5787,200ml,Oily,Female,Stick,Salicylic Acid,FALSE,Italy
+Ultra CC Cream,Anastasia Beverly Hills,BB Cream,Monthly,119.6,9926.8,? 5000+,4.5,2812,200ml,Oily,Female,Spray,Hyaluronic Acid,FALSE,USA
+Magic Foundation,RMS Beauty,Bronzer,Occasional,120.89,10033.87,? 5000+,2.9,2995,50ml,Oily,Unisex,Tube,Vitamin C,FALSE,Australia
+Perfect Blush,Clinique,Powder,Monthly,136.64,11341.12,? 5000+,2.3,9817,100ml,Sensitive,Male,Tube,Aloe Vera,TRUE,UK
+Super Lip Gloss,Sisley,BB Cream,Occasional,105.97,8795.51,? 5000+,3.8,6705,150ml,Oily,Female,Spray,Aloe Vera,TRUE,Italy
+Super Blush,Anastasia Beverly Hills,Foundation,Daily,142.12,11795.96,? 5000+,3.4,9423,250ml,Dry,Female,Tube,Retinol,TRUE,Australia
+Perfect Eye Shadow,Glossier,Setting Spray,Monthly,103.69,8606.27,? 5000+,4.8,6741,150ml,Dry,Male,Compact,Vitamin C,TRUE,USA
+Perfect Powder,Yves Saint Laurent,Highlighter,Monthly,79.97,6637.51,? 5000+,1.8,8236,250ml,Normal,Unisex,Bottle,Glycerin,FALSE,UK
+Ultra Blush,Huda Beauty,Moisturizer,Monthly,44.62,3703.46,? 2000-? 4999,4.1,7991,200ml,Oily,Female,Bottle,Shea Butter,TRUE,UK
+Divine Primer,Becca,Eyeliner,Daily,136.24,11307.92,? 5000+,4.7,1645,50ml,Oily,Male,Stick,Glycerin,FALSE,Italy
+Perfect Highlighter,Morphe,Eyeliner,Occasional,146.43,12153.69,? 5000+,3.4,946,250ml,Sensitive,Unisex,Tube,Glycerin,TRUE,Japan
+Perfect Eyeliner,ColourPop,Concealer,Daily,129.74,10768.42,? 5000+,2,2946,250ml,Normal,Unisex,Spray,Retinol,TRUE,USA
+Ultra Cleanser,Bobby Brown,Foundation,Daily,73.44,6095.52,? 5000+,2,3142,50ml,Combination,Unisex,Compact,Salicylic Acid,TRUE,South Korea
+Perfect Makeup Remover,RMS Beauty,Lip Liner,Daily,60.46,5018.18,? 5000+,3.5,4261,100ml,Combination,Female,Bottle,Aloe Vera,TRUE,France
+Divine BB Cream,Pat McGrath Labs,Powder,Occasional,42.04,3489.32,? 2000-? 4999,2.4,3548,200ml,Combination,Unisex,Jar,Salicylic Acid,TRUE,France
+Divine Bronzer,Juvia’s Place,Setting Spray,Daily,38.4,3187.2,? 2000-? 4999,4.6,5068,250ml,Oily,Male,Spray,Hyaluronic Acid,FALSE,UK
+Super Lip Liner,Kiehl’s,Cleanser,Daily,108.54,9008.82,? 5000+,4.8,999,150ml,Normal,Unisex,Bottle,Salicylic Acid,TRUE,Australia
+Super Foundation,NARS,Face Mask,Weekly,25.85,2145.55,? 2000-? 4999,3.8,5070,200ml,Combination,Female,Jar,Vitamin C,FALSE,Australia
+Divine Exfoliator,Danessa Myricks,Contour,Monthly,142.82,11854.06,? 5000+,2.5,9883,100ml,Sensitive,Female,Spray,Hyaluronic Acid,TRUE,Japan
+Perfect BB Cream,Sisley,Eye Shadow,Occasional,142.43,11821.69,? 5000+,4.6,2351,150ml,Normal,Male,Spray,Shea Butter,TRUE,USA
+Ultra Serum,Perricone MD,Setting Spray,Monthly,109.25,9067.75,? 5000+,4.2,3562,50ml,Normal,Male,Bottle,Aloe Vera,TRUE,Germany
+Divine Serum,NARS,CC Cream,Daily,63.82,5297.06,? 5000+,2.1,1558,150ml,Dry,Male,Tube,Vitamin C,FALSE,South Korea
+Divine Highlighter,Anastasia Beverly Hills,Eyeliner,Occasional,96.57,8015.31,? 5000+,1.6,4649,50ml,Combination,Female,Stick,Shea Butter,FALSE,Australia
+Ultra Highlighter,Glossier,Makeup Remover,Weekly,81.47,6762.01,? 5000+,3.5,7022,150ml,Sensitive,Male,Compact,Vitamin C,TRUE,South Korea
+Magic Serum,Tarte,Eyeliner,Occasional,65.82,5463.06,? 5000+,1.3,5002,250ml,Oily,Female,Compact,Hyaluronic Acid,FALSE,South Korea
+Perfect Powder,Laura Mercier,Contour,Occasional,64.75,5374.25,? 5000+,3.5,1783,150ml,Oily,Unisex,Spray,Hyaluronic Acid,TRUE,Japan
+Super Cleanser,Bourjois,CC Cream,Occasional,65.16,5408.28,? 5000+,3.9,6707,100ml,Oily,Female,Stick,Salicylic Acid,FALSE,Australia
+Divine Concealer,Milk Makeup,Foundation,Occasional,132.63,11008.29,? 5000+,4.7,6350,50ml,Combination,Unisex,Tube,Hyaluronic Acid,FALSE,Italy
+Ultra BB Cream,Shiseido,Cleanser,Daily,35.49,2945.67,? 2000-? 4999,1.4,3418,100ml,Combination,Female,Compact,Vitamin C,FALSE,USA
+Magic Concealer,Yves Saint Laurent,Exfoliator,Weekly,104.76,8695.08,? 5000+,2.5,5584,150ml,Normal,Male,Stick,Aloe Vera,TRUE,UK
+Divine Primer,Morphe,CC Cream,Daily,126.62,10509.46,? 5000+,3.1,228,150ml,Dry,Unisex,Jar,Hyaluronic Acid,TRUE,Italy
+Divine Highlighter,E.l.f.,Concealer,Weekly,102.31,8491.73,? 5000+,4.8,3220,150ml,Oily,Female,Bottle,Glycerin,TRUE,South Korea
+Perfect CC Cream,NARS,Bronzer,Monthly,45.99,3817.17,? 2000-? 4999,2.5,4133,100ml,Combination,Unisex,Bottle,Salicylic Acid,TRUE,South Korea
+Divine BB Cream,Laura Mercier,Foundation,Monthly,103.16,8562.28,? 5000+,2.4,1202,150ml,Sensitive,Unisex,Jar,Retinol,TRUE,Australia
+Perfect Eyeliner,Rare Beauty,Powder,Monthly,32.02,2657.66,? 2000-? 4999,4.8,6744,30ml,Combination,Male,Compact,Vitamin C,FALSE,UK
+Perfect Contour,Natasha Denona,Contour,Daily,109.15,9059.45,? 5000+,2.5,8361,200ml,Sensitive,Female,Tube,Salicylic Acid,TRUE,Japan
+Super BB Cream,Huda Beauty,Primer,Monthly,57.36,4760.88,? 2000-? 4999,3.8,3738,50ml,Sensitive,Male,Tube,Shea Butter,TRUE,Australia
+Ultra Concealer,Patrick Ta,Moisturizer,Monthly,121.9,10117.7,? 5000+,1.7,6124,30ml,Combination,Unisex,Stick,Vitamin C,TRUE,Germany
+Magic Bronzer,Ilia Beauty,Highlighter,Weekly,135.32,11231.56,? 5000+,1.1,2457,30ml,Normal,Female,Bottle,Aloe Vera,FALSE,USA
+Super Contour,Laura Mercier,Cleanser,Occasional,94.19,7817.77,? 5000+,3.9,6048,50ml,Oily,Male,Compact,Hyaluronic Acid,TRUE,Italy
+Ultra Primer,Yves Saint Laurent,Makeup Remover,Daily,141.56,11749.48,? 5000+,1.6,1947,200ml,Dry,Female,Jar,Hyaluronic Acid,TRUE,Australia
+Divine Face Mask,Becca,Setting Spray,Daily,20.84,1729.72,? 1000-? 1999,4,5919,50ml,Oily,Male,Jar,Vitamin C,FALSE,Japan
+Ultra Face Oil,Shiseido,Primer,Monthly,19.66,1631.78,? 1000-? 1999,2.2,9700,100ml,Dry,Unisex,Bottle,Hyaluronic Acid,TRUE,Australia
+Divine Lip Gloss,Juvia’s Place,Cleanser,Occasional,137.69,11428.27,? 5000+,3.5,5234,250ml,Combination,Male,Jar,Salicylic Acid,FALSE,Australia
+Magic Lip Gloss,Becca,Contour,Weekly,68.32,5670.56,? 5000+,1.6,499,150ml,Oily,Female,Compact,Vitamin C,FALSE,USA
+Ultra CC Cream,Hourglass,Highlighter,Weekly,25.07,2080.81,? 2000-? 4999,1.3,1556,250ml,Combination,Unisex,Jar,Glycerin,FALSE,Japan
+Magic Lip Liner,Ilia Beauty,Face Oil,Daily,110.26,9151.58,? 5000+,1,1018,100ml,Dry,Female,Tube,Hyaluronic Acid,TRUE,Italy
+Divine CC Cream,Bobby Brown,Face Mask,Occasional,74.56,6188.48,? 5000+,1.2,8198,150ml,Combination,Unisex,Spray,Glycerin,TRUE,Germany
+Divine Foundation,Patrick Ta,Cleanser,Daily,92.06,7640.98,? 5000+,1.9,1332,30ml,Sensitive,Male,Tube,Salicylic Acid,FALSE,Italy
+Magic Serum,ColourPop,Highlighter,Weekly,96.46,8006.18,? 5000+,4.4,3308,250ml,Oily,Unisex,Compact,Shea Butter,TRUE,South Korea
+Divine Serum,KVD Beauty,Lipstick,Daily,18.93,1571.19,? 1000-? 1999,3.1,6253,50ml,Normal,Unisex,Spray,Salicylic Acid,TRUE,USA
+Divine Lip Gloss,Juvia’s Place,Mascara,Occasional,64.03,5314.49,? 5000+,2.5,9528,200ml,Sensitive,Male,Spray,Shea Butter,TRUE,Japan
+Magic Lipstick,Drunk Elephant,Lip Gloss,Weekly,48.94,4062.02,? 2000-? 4999,1.7,9317,50ml,Sensitive,Unisex,Stick,Retinol,TRUE,Italy
+Ultra Lipstick,Glossier,Mascara,Monthly,87.32,7247.56,? 5000+,2.3,9796,200ml,Normal,Unisex,Compact,Hyaluronic Acid,TRUE,Germany
+Ultra Blush,Laura Mercier,Makeup Remover,Monthly,67.11,5570.13,? 5000+,3.6,9943,150ml,Combination,Unisex,Jar,Aloe Vera,FALSE,UK
+Ultra BB Cream,Tatcha,Face Mask,Daily,126.39,10490.37,? 5000+,4.2,5702,30ml,Combination,Male,Spray,Aloe Vera,TRUE,South Korea
+Magic Face Mask,Perricone MD,Face Oil,Monthly,32.63,2708.29,? 2000-? 4999,1.3,3151,150ml,Normal,Unisex,Compact,Glycerin,TRUE,Japan
+Divine Moisturizer,Danessa Myricks,Highlighter,Daily,106.19,8813.77,? 5000+,1.1,1641,50ml,Dry,Unisex,Stick,Aloe Vera,FALSE,USA
+Super Primer,Fenty Beauty,CC Cream,Monthly,58.78,4878.74,? 2000-? 4999,1.5,6828,150ml,Oily,Male,Compact,Shea Butter,FALSE,Australia
+Super CC Cream,Kiehl’s,Powder,Occasional,26.93,2235.19,? 2000-? 4999,3.7,7245,30ml,Oily,Male,Tube,Hyaluronic Acid,FALSE,Australia
+Super Face Oil,Bite Beauty,Makeup Remover,Weekly,86.84,7207.72,? 5000+,2.7,8121,200ml,Combination,Female,Spray,Glycerin,TRUE,Australia
+Magic Face Oil,RMS Beauty,Lip Liner,Occasional,39.89,3310.87,? 2000-? 4999,1.2,7009,30ml,Dry,Unisex,Stick,Vitamin C,FALSE,France
+Ultra Concealer,Becca,Highlighter,Weekly,107.98,8962.34,? 5000+,4.5,8426,100ml,Sensitive,Unisex,Bottle,Shea Butter,FALSE,UK
+Ultra Lip Liner,Too Faced,Moisturizer,Weekly,82.61,6856.63,? 5000+,4.7,1095,150ml,Combination,Female,Tube,Vitamin C,TRUE,Japan
+Super CC Cream,Ilia Beauty,Blush,Weekly,123.56,10255.48,? 5000+,3.1,9117,100ml,Dry,Female,Tube,Salicylic Acid,FALSE,South Korea
+Magic Powder,Perricone MD,Concealer,Weekly,62.36,5175.88,? 5000+,1.1,9612,200ml,Sensitive,Female,Compact,Glycerin,TRUE,Italy
+Divine Setting Spray,Morphe,Foundation,Monthly,144.37,11982.71,? 5000+,3.8,6481,250ml,Dry,Female,Jar,Shea Butter,TRUE,France
+Divine Highlighter,Juvia’s Place,Eyeliner,Weekly,86.6,7187.8,? 5000+,1.2,3279,150ml,Normal,Unisex,Jar,Aloe Vera,TRUE,Germany
+Divine CC Cream,Clinique,Concealer,Weekly,20.52,1703.16,? 1000-? 1999,1.3,6202,250ml,Sensitive,Male,Stick,Salicylic Acid,TRUE,Australia
+Perfect CC Cream,Perricone MD,CC Cream,Monthly,126.55,10503.65,? 5000+,2.9,7858,30ml,Normal,Female,Bottle,Vitamin C,TRUE,Japan
+Perfect Lipstick,Danessa Myricks,Powder,Occasional,67.49,5601.67,? 5000+,3.6,7961,100ml,Combination,Female,Stick,Shea Butter,FALSE,France
+Super Moisturizer,Charlotte Tilbury,Setting Spray,Weekly,56.61,4698.63,? 2000-? 4999,3,9695,200ml,Sensitive,Unisex,Bottle,Retinol,TRUE,UK
+Magic Powder,ColourPop,Lip Gloss,Weekly,33.02,2740.66,? 2000-? 4999,1.3,9341,200ml,Oily,Unisex,Spray,Retinol,FALSE,France
+Divine Cleanser,Becca,Face Mask,Monthly,63.63,5281.29,? 5000+,4.5,6366,100ml,Combination,Unisex,Tube,Glycerin,TRUE,Germany
+Perfect Cleanser,Bourjois,Foundation,Daily,60.11,4989.13,? 2000-? 4999,2.6,6222,150ml,Sensitive,Unisex,Bottle,Retinol,FALSE,Italy
+Super Setting Spray,IT Cosmetics,Lip Liner,Monthly,13.48,1118.84,? 1000-? 1999,2.5,1724,150ml,Sensitive,Unisex,Tube,Vitamin C,FALSE,Germany
+Perfect Setting Spray,Kylie Cosmetics,Mascara,Daily,24.25,2012.75,? 2000-? 4999,4.4,1836,100ml,Normal,Male,Stick,Glycerin,FALSE,Australia
+Super Lip Gloss,Perricone MD,Face Mask,Daily,47.15,3913.45,? 2000-? 4999,1.1,2696,100ml,Sensitive,Female,Tube,Salicylic Acid,FALSE,Japan
+Magic Face Mask,Make Up For Ever,Cleanser,Daily,62.29,5170.07,? 5000+,4.8,1078,30ml,Sensitive,Unisex,Tube,Glycerin,FALSE,Germany
+Super Contour,Make Up For Ever,Eye Shadow,Occasional,28.98,2405.34,? 2000-? 4999,3.3,4397,30ml,Sensitive,Male,Tube,Retinol,FALSE,Italy
+Super Primer,Fenty Beauty,Lip Gloss,Occasional,76.67,6363.61,? 5000+,4.7,2896,250ml,Normal,Male,Stick,Glycerin,TRUE,Japan
+Divine Eyeliner,Laura Mercier,Eye Shadow,Weekly,95.91,7960.53,? 5000+,3.9,3941,100ml,Dry,Female,Tube,Glycerin,FALSE,Italy
+Magic Powder,Pat McGrath Labs,Highlighter,Monthly,67.95,5639.85,? 5000+,2,853,200ml,Sensitive,Female,Compact,Aloe Vera,TRUE,Germany
+Perfect Makeup Remover,Shiseido,Face Mask,Weekly,90.85,7540.55,? 5000+,4.1,147,150ml,Combination,Male,Compact,Vitamin C,TRUE,Australia
+Perfect Exfoliator,IT Cosmetics,Powder,Occasional,34.58,2870.14,? 2000-? 4999,1.6,7972,30ml,Oily,Male,Bottle,Salicylic Acid,TRUE,France
+Super Exfoliator,Bobby Brown,Primer,Monthly,11.82,981.06,? 500-? 999,4.9,499,50ml,Oily,Female,Jar,Shea Butter,FALSE,UK
+Divine Setting Spray,Patrick Ta,Cleanser,Monthly,38.81,3221.23,? 2000-? 4999,1.1,6897,250ml,Sensitive,Unisex,Stick,Glycerin,TRUE,Japan
+Divine CC Cream,Laura Mercier,Face Oil,Occasional,63.73,5289.59,? 5000+,4.9,2341,100ml,Oily,Male,Bottle,Aloe Vera,TRUE,UK
+Super Bronzer,Huda Beauty,Cleanser,Occasional,139.34,11565.22,? 5000+,4.2,418,200ml,Normal,Female,Compact,Hyaluronic Acid,TRUE,Australia
+Divine Foundation,Bobby Brown,Mascara,Occasional,132.98,11037.34,? 5000+,1.7,1110,30ml,Dry,Male,Bottle,Shea Butter,TRUE,Australia
+Divine Eye Shadow,KVD Beauty,Eye Shadow,Occasional,100.55,8345.65,? 5000+,3.2,3552,100ml,Dry,Female,Stick,Retinol,FALSE,USA
+Divine CC Cream,Tatcha,Powder,Weekly,55.35,4594.05,? 2000-? 4999,4.8,9836,150ml,Normal,Unisex,Jar,Glycerin,FALSE,Germany
+Ultra Highlighter,Fenty Beauty,Face Mask,Daily,59.29,4921.07,? 2000-? 4999,4.1,4265,250ml,Combination,Male,Stick,Hyaluronic Acid,TRUE,Australia
+Ultra Setting Spray,Charlotte Tilbury,Blush,Monthly,59.72,4956.76,? 2000-? 4999,1.6,3906,100ml,Normal,Female,Bottle,Glycerin,TRUE,Australia
+Perfect Moisturizer,Huda Beauty,Foundation,Monthly,14.83,1230.89,? 1000-? 1999,3.6,2831,50ml,Dry,Female,Stick,Hyaluronic Acid,FALSE,Italy
+Super Cleanser,Becca,Eye Shadow,Weekly,139.22,11555.26,? 5000+,3.5,8580,150ml,Dry,Male,Jar,Vitamin C,TRUE,South Korea
+Ultra Primer,IT Cosmetics,Eye Shadow,Daily,96.78,8032.74,? 5000+,1.8,6338,100ml,Dry,Male,Bottle,Salicylic Acid,FALSE,Italy
+Magic Blush,Pat McGrath Labs,Setting Spray,Weekly,80.95,6718.85,? 5000+,4.2,9533,150ml,Combination,Unisex,Spray,Retinol,TRUE,Australia
+Ultra Mascara,Juvia’s Place,Powder,Weekly,73.16,6072.28,? 5000+,3,1840,100ml,Oily,Female,Stick,Vitamin C,FALSE,South Korea
+Divine Contour,Patrick Ta,Highlighter,Daily,23.93,1986.19,? 1000-? 1999,2.5,2855,100ml,Combination,Female,Spray,Aloe Vera,TRUE,USA
+Super Primer,Yves Saint Laurent,Lip Gloss,Daily,140.09,11627.47,? 5000+,3.7,1418,150ml,Oily,Female,Compact,Retinol,TRUE,Australia
+Magic Blush,Farsali,Mascara,Daily,120.72,10019.76,? 5000+,2.6,9027,50ml,Normal,Male,Jar,Aloe Vera,FALSE,Japan
+Ultra Face Mask,KVD Beauty,Face Oil,Weekly,76.2,6324.6,? 5000+,4.5,5291,100ml,Oily,Unisex,Jar,Aloe Vera,TRUE,France
+Ultra Makeup Remover,Glossier,Eyeliner,Daily,103.95,8627.85,? 5000+,3.4,7355,100ml,Sensitive,Female,Compact,Vitamin C,TRUE,UK
+Divine Serum,Patrick Ta,Powder,Occasional,134.74,11183.42,? 5000+,1.1,6700,30ml,Dry,Unisex,Jar,Hyaluronic Acid,FALSE,Australia
+Super Lip Gloss,Make Up For Ever,BB Cream,Occasional,36.54,3032.82,? 2000-? 4999,3.5,3958,250ml,Combination,Male,Jar,Aloe Vera,TRUE,Italy
+Divine Moisturizer,Danessa Myricks,Foundation,Monthly,12.24,1015.92,? 1000-? 1999,2.6,7870,250ml,Sensitive,Unisex,Jar,Hyaluronic Acid,TRUE,Germany
+Perfect Concealer,Farsali,CC Cream,Daily,133.89,11112.87,? 5000+,2.2,5023,30ml,Normal,Unisex,Jar,Retinol,FALSE,Italy
+Magic Face Mask,Patrick Ta,Eyeliner,Occasional,71.44,5929.52,? 5000+,3.9,5316,150ml,Sensitive,Female,Spray,Hyaluronic Acid,FALSE,South Korea
+Magic Face Mask,Bite Beauty,Eyeliner,Occasional,96.29,7992.07,? 5000+,3.6,2059,250ml,Combination,Male,Spray,Glycerin,TRUE,France
+Ultra Bronzer,Ilia Beauty,Serum,Monthly,28.05,2328.15,? 2000-? 4999,5,4094,100ml,Combination,Male,Tube,Hyaluronic Acid,TRUE,South Korea
+Divine Face Oil,Urban Decay,Lip Gloss,Monthly,68.57,5691.31,? 5000+,3.4,3896,250ml,Sensitive,Male,Jar,Shea Butter,FALSE,South Korea
+Divine Primer,Tarte,Concealer,Daily,144.6,12001.8,? 5000+,2.1,114,200ml,Sensitive,Female,Jar,Aloe Vera,FALSE,Japan
+Magic Face Mask,Make Up For Ever,Eye Shadow,Weekly,145.06,12039.98,? 5000+,3.9,8237,200ml,Combination,Unisex,Compact,Hyaluronic Acid,FALSE,UK
+Perfect Eye Shadow,Hourglass,BB Cream,Weekly,29.47,2446.01,? 2000-? 4999,1.8,6841,30ml,Dry,Unisex,Spray,Vitamin C,FALSE,Japan
+Divine Face Mask,Drunk Elephant,Eye Shadow,Monthly,99.03,8219.49,? 5000+,4,3641,150ml,Dry,Male,Tube,Salicylic Acid,TRUE,Germany
+Divine Exfoliator,Drunk Elephant,Bronzer,Occasional,133.27,11061.41,? 5000+,2.4,6058,200ml,Sensitive,Male,Tube,Aloe Vera,FALSE,Germany
+Perfect Highlighter,Natasha Denona,CC Cream,Monthly,87.82,7289.06,? 5000+,3.9,3154,200ml,Sensitive,Unisex,Stick,Salicylic Acid,TRUE,UK
+Super Face Mask,RMS Beauty,Mascara,Daily,142.81,11853.23,? 5000+,3.1,669,250ml,Oily,Male,Bottle,Glycerin,TRUE,USA
+Perfect Powder,Patrick Ta,Powder,Weekly,91.46,7591.18,? 5000+,3.6,3547,30ml,Oily,Female,Stick,Retinol,TRUE,Japan
+Ultra Contour,Farsali,Lip Liner,Occasional,76.07,6313.81,? 5000+,3.5,8209,30ml,Combination,Female,Jar,Shea Butter,FALSE,UK
+Magic Highlighter,Morphe,Foundation,Monthly,94.77,7865.91,? 5000+,4.1,7622,30ml,Normal,Male,Tube,Shea Butter,TRUE,USA
+Magic CC Cream,Sisley,Face Oil,Weekly,58.62,4865.46,? 2000-? 4999,3.1,3513,50ml,Dry,Female,Compact,Glycerin,FALSE,Italy
+Perfect Powder,IT Cosmetics,Moisturizer,Occasional,40.79,3385.57,? 2000-? 4999,3.6,2309,50ml,Oily,Female,Spray,Retinol,TRUE,Japan
+Divine Exfoliator,Shiseido,Moisturizer,Occasional,148.52,12327.16,? 5000+,4.8,2770,30ml,Sensitive,Male,Jar,Salicylic Acid,FALSE,UK
+Perfect Eyeliner,Danessa Myricks,Mascara,Daily,95.58,7933.14,? 5000+,3.4,3210,100ml,Oily,Female,Spray,Aloe Vera,TRUE,Australia
+Perfect Powder,Rare Beauty,Concealer,Daily,72.02,5977.66,? 5000+,3.2,7904,250ml,Sensitive,Female,Bottle,Vitamin C,FALSE,USA
+Divine Blush,Yves Saint Laurent,BB Cream,Monthly,77.03,6393.49,? 5000+,2.9,1123,100ml,Oily,Female,Spray,Glycerin,FALSE,Germany
+Super Lipstick,Drunk Elephant,Face Mask,Monthly,22.61,1876.63,? 1000-? 1999,2.4,6893,50ml,Combination,Female,Tube,Shea Butter,FALSE,Italy
+Divine Serum,Glossier,Exfoliator,Occasional,109.66,9101.78,? 5000+,4.9,544,200ml,Sensitive,Male,Compact,Aloe Vera,TRUE,UK
+Super Eyeliner,Kiehl’s,Makeup Remover,Weekly,77.02,6392.66,? 5000+,1.3,294,200ml,Oily,Female,Stick,Shea Butter,TRUE,USA
+Perfect Serum,Rare Beauty,Concealer,Monthly,23.89,1982.87,? 1000-? 1999,2.8,4018,100ml,Combination,Female,Tube,Glycerin,FALSE,UK
+Divine Powder,Laura Mercier,Primer,Weekly,78.59,6522.97,? 5000+,4.8,995,200ml,Sensitive,Female,Bottle,Salicylic Acid,FALSE,Italy
+Divine Eyeliner,Perricone MD,BB Cream,Monthly,32.05,2660.15,? 2000-? 4999,3.4,7980,30ml,Normal,Male,Jar,Aloe Vera,FALSE,Australia
+Magic Face Mask,Hourglass,Blush,Occasional,138.62,11505.46,? 5000+,4.4,4565,30ml,Normal,Unisex,Spray,Shea Butter,TRUE,Japan
+Magic Concealer,Sisley,Primer,Weekly,53.15,4411.45,? 2000-? 4999,2.9,2866,100ml,Combination,Female,Bottle,Salicylic Acid,TRUE,USA
+Magic Primer,Fenty Beauty,Makeup Remover,Occasional,47.13,3911.79,? 2000-? 4999,1.6,5183,100ml,Sensitive,Male,Spray,Vitamin C,FALSE,South Korea
+Magic Primer,RMS Beauty,Makeup Remover,Daily,83.71,6947.93,? 5000+,1.6,4739,150ml,Sensitive,Female,Stick,Vitamin C,FALSE,South Korea
+Magic Exfoliator,Tarte,Face Mask,Occasional,80.99,6722.17,? 5000+,1.6,1326,150ml,Oily,Female,Compact,Vitamin C,TRUE,Germany
+Perfect Powder,Yves Saint Laurent,Foundation,Daily,99.55,8262.65,? 5000+,2.5,5389,100ml,Dry,Female,Tube,Retinol,FALSE,South Korea
+Super Face Mask,IT Cosmetics,BB Cream,Daily,32.65,2709.95,? 2000-? 4999,3.3,8633,150ml,Dry,Male,Spray,Shea Butter,FALSE,UK
+Perfect Contour,Laura Mercier,Serum,Occasional,53.74,4460.42,? 2000-? 4999,3.8,2311,150ml,Normal,Unisex,Stick,Vitamin C,TRUE,Australia
+Perfect Lip Gloss,Becca,Mascara,Monthly,52.12,4325.96,? 2000-? 4999,2.2,5218,250ml,Combination,Unisex,Spray,Retinol,FALSE,UK
+Super Highlighter,Too Faced,BB Cream,Weekly,23.42,1943.86,? 1000-? 1999,3,7249,50ml,Dry,Female,Stick,Glycerin,FALSE,UK
+Divine Eye Shadow,Clinique,Contour,Monthly,34.91,2897.53,? 2000-? 4999,1.1,6724,100ml,Dry,Unisex,Jar,Aloe Vera,FALSE,USA
+Divine Eye Shadow,Bobby Brown,Serum,Occasional,82.74,6867.42,? 5000+,4.9,5728,250ml,Normal,Male,Jar,Glycerin,TRUE,Japan
+Super Lip Liner,Ilia Beauty,Mascara,Monthly,23.18,1923.94,? 1000-? 1999,2.1,8513,250ml,Combination,Male,Bottle,Retinol,TRUE,Germany
+Perfect Face Mask,Glossier,Lip Liner,Monthly,118.9,9868.7,? 5000+,4.3,5517,200ml,Oily,Unisex,Compact,Hyaluronic Acid,FALSE,France
+Super Moisturizer,Juvia’s Place,Setting Spray,Occasional,132.91,11031.53,? 5000+,2.2,1661,30ml,Dry,Female,Compact,Glycerin,FALSE,France
+Divine Face Mask,ColourPop,Makeup Remover,Occasional,38.76,3217.08,? 2000-? 4999,4,6157,150ml,Dry,Male,Stick,Aloe Vera,TRUE,Japan
+Perfect CC Cream,Too Faced,Highlighter,Monthly,105.55,8760.65,? 5000+,1.6,8498,50ml,Sensitive,Unisex,Tube,Retinol,FALSE,South Korea
+Super Bronzer,Bite Beauty,Eye Shadow,Occasional,81.96,6802.68,? 5000+,3.9,2450,200ml,Dry,Female,Stick,Salicylic Acid,TRUE,South Korea
+Perfect Moisturizer,NARS,Cleanser,Daily,108.75,9026.25,? 5000+,2.4,9948,250ml,Dry,Male,Spray,Shea Butter,TRUE,South Korea
+Magic Lip Liner,Anastasia Beverly Hills,CC Cream,Daily,112.17,9310.11,? 5000+,1.9,9969,30ml,Normal,Unisex,Spray,Retinol,FALSE,Australia
+Magic Lip Gloss,Huda Beauty,Serum,Weekly,55.27,4587.41,? 2000-? 4999,3.3,6488,30ml,Sensitive,Female,Tube,Shea Butter,FALSE,Japan
+Divine Face Mask,RMS Beauty,Eyeliner,Monthly,76.56,6354.48,? 5000+,1.2,3780,200ml,Oily,Female,Tube,Salicylic Acid,FALSE,Germany
+Super Highlighter,Glossier,Lip Liner,Daily,53.36,4428.88,? 2000-? 4999,2.4,8981,100ml,Combination,Male,Jar,Retinol,TRUE,Italy
+Perfect Foundation,Ilia Beauty,Concealer,Daily,29.81,2474.23,? 2000-? 4999,4.7,610,250ml,Oily,Unisex,Stick,Glycerin,TRUE,USA
+Ultra Serum,Natasha Denona,Serum,Weekly,89.3,7411.9,? 5000+,3.4,2035,100ml,Sensitive,Male,Bottle,Glycerin,FALSE,Italy
+Ultra Lipstick,Milk Makeup,Bronzer,Monthly,19.19,1592.77,? 1000-? 1999,2.7,8102,200ml,Combination,Female,Tube,Hyaluronic Acid,TRUE,Australia
+Ultra Eye Shadow,Glossier,Bronzer,Monthly,10.99,912.17,? 500-? 999,1.4,7530,50ml,Combination,Male,Compact,Shea Butter,TRUE,France
+Divine Makeup Remover,Tarte,Eye Shadow,Daily,44.82,3720.06,? 2000-? 4999,3.6,9368,100ml,Normal,Unisex,Bottle,Aloe Vera,TRUE,France
+Ultra Foundation,ColourPop,Face Mask,Daily,119.2,9893.6,? 5000+,4.7,448,50ml,Dry,Male,Stick,Salicylic Acid,TRUE,France
+Perfect Highlighter,Bourjois,Lipstick,Daily,118.98,9875.34,? 5000+,2.2,3101,30ml,Sensitive,Male,Compact,Shea Butter,TRUE,France
+Ultra Concealer,ColourPop,Serum,Monthly,39.31,3262.73,? 2000-? 4999,4,4562,250ml,Oily,Female,Bottle,Vitamin C,TRUE,Australia
+Magic Cleanser,Hourglass,Bronzer,Weekly,39.28,3260.24,? 2000-? 4999,4.3,361,50ml,Oily,Unisex,Stick,Retinol,TRUE,South Korea
+Magic Eye Shadow,Kiehl’s,Concealer,Weekly,13.42,1113.86,? 1000-? 1999,1.4,4355,30ml,Combination,Unisex,Stick,Retinol,FALSE,UK
+Divine Cleanser,Danessa Myricks,Eyeliner,Daily,143.85,11939.55,? 5000+,2.8,2279,50ml,Oily,Unisex,Tube,Glycerin,TRUE,France
+Magic Makeup Remover,RMS Beauty,Concealer,Daily,144,11952,? 5000+,2.4,1361,250ml,Combination,Unisex,Tube,Aloe Vera,FALSE,France
+Super Serum,Fenty Beauty,Eye Shadow,Daily,73.73,6119.59,? 5000+,2,6420,200ml,Oily,Unisex,Spray,Glycerin,FALSE,USA
+Perfect Eye Shadow,KVD Beauty,Lip Liner,Monthly,139.51,11579.33,? 5000+,3,4208,200ml,Normal,Unisex,Compact,Glycerin,FALSE,South Korea
+Perfect Serum,Sisley,Face Mask,Daily,57.84,4800.72,? 2000-? 4999,4.4,6314,30ml,Normal,Female,Jar,Salicylic Acid,FALSE,Italy
+Super Face Oil,Sisley,Blush,Occasional,115.95,9623.85,? 5000+,1.8,1913,30ml,Normal,Female,Compact,Aloe Vera,FALSE,France
+Magic Setting Spray,ColourPop,Serum,Daily,54.67,4537.61,? 2000-? 4999,4.7,6177,200ml,Combination,Unisex,Tube,Shea Butter,TRUE,UK
+Perfect BB Cream,RMS Beauty,Foundation,Weekly,11.16,926.28,? 500-? 999,1.7,7255,150ml,Combination,Male,Tube,Hyaluronic Acid,TRUE,South Korea
+Super Lipstick,Charlotte Tilbury,Exfoliator,Weekly,83.83,6957.89,? 5000+,2.5,4536,100ml,Sensitive,Unisex,Spray,Retinol,FALSE,Japan
+Magic Contour,Morphe,Eyeliner,Monthly,135.63,11257.29,? 5000+,3.3,4929,200ml,Normal,Male,Bottle,Glycerin,FALSE,Australia
+Ultra Face Oil,KVD Beauty,Exfoliator,Monthly,120.05,9964.15,? 5000+,1.5,2385,30ml,Combination,Unisex,Bottle,Aloe Vera,FALSE,Japan
+Super Exfoliator,Milk Makeup,Powder,Monthly,29.58,2455.14,? 2000-? 4999,4.9,5080,50ml,Combination,Female,Bottle,Salicylic Acid,TRUE,Italy
+Perfect Makeup Remover,Perricone MD,Eye Shadow,Weekly,109.08,9053.64,? 5000+,2.3,4106,250ml,Dry,Male,Jar,Retinol,TRUE,Italy
+Ultra Contour,Glossier,Moisturizer,Monthly,96.79,8033.57,? 5000+,1.7,1467,200ml,Sensitive,Male,Tube,Shea Butter,TRUE,UK
+Ultra Contour,Morphe,Blush,Daily,40.94,3398.02,? 2000-? 4999,2.1,5447,50ml,Oily,Unisex,Bottle,Salicylic Acid,FALSE,Germany
+Magic BB Cream,Tarte,Mascara,Monthly,124.13,10302.79,? 5000+,3.6,7436,250ml,Combination,Male,Stick,Shea Butter,FALSE,France
+Ultra Lip Gloss,RMS Beauty,Moisturizer,Daily,38.71,3212.93,? 2000-? 4999,1.6,6872,50ml,Normal,Male,Compact,Hyaluronic Acid,FALSE,UK
+Perfect Eye Shadow,Make Up For Ever,BB Cream,Daily,120.73,10020.59,? 5000+,3.2,6460,100ml,Combination,Female,Bottle,Glycerin,TRUE,Italy
+Super Primer,Fenty Beauty,Lipstick,Monthly,47.72,3960.76,? 2000-? 4999,2.3,2923,250ml,Oily,Male,Spray,Retinol,FALSE,Germany
+Magic Lip Liner,Pat McGrath Labs,Contour,Monthly,48.7,4042.1,? 2000-? 4999,3.6,3495,100ml,Oily,Male,Compact,Aloe Vera,FALSE,USA
+Divine Bronzer,Clinique,Bronzer,Monthly,32.01,2656.83,? 2000-? 4999,1.7,3610,250ml,Combination,Female,Tube,Glycerin,FALSE,USA
+Magic Contour,RMS Beauty,Eye Shadow,Weekly,97.14,8062.62,? 5000+,4.2,806,100ml,Normal,Unisex,Jar,Salicylic Acid,FALSE,UK
+Ultra Lipstick,Becca,Face Mask,Monthly,73.9,6133.7,? 5000+,2,6344,50ml,Dry,Unisex,Tube,Glycerin,FALSE,USA
+Perfect Makeup Remover,ColourPop,Mascara,Occasional,89.07,7392.81,? 5000+,1.2,2621,30ml,Sensitive,Unisex,Compact,Glycerin,FALSE,Italy
+Divine Lip Gloss,Yves Saint Laurent,Mascara,Monthly,21.85,1813.55,? 1000-? 1999,2.6,6279,30ml,Dry,Unisex,Jar,Vitamin C,FALSE,Japan
+Perfect Blush,Anastasia Beverly Hills,Bronzer,Weekly,89.41,7421.03,? 5000+,1.9,5880,100ml,Sensitive,Female,Compact,Retinol,TRUE,Italy
+Ultra Makeup Remover,Bourjois,Blush,Occasional,15.62,1296.46,? 1000-? 1999,3.4,2140,250ml,Sensitive,Unisex,Jar,Vitamin C,TRUE,France
+Super Face Mask,Laura Mercier,Lip Gloss,Occasional,122.15,10138.45,? 5000+,3.6,4326,150ml,Dry,Female,Compact,Aloe Vera,FALSE,France
+Magic Eyeliner,Tatcha,BB Cream,Weekly,10.25,850.75,? 500-? 999,3,5924,200ml,Sensitive,Male,Stick,Salicylic Acid,TRUE,South Korea
+Ultra Setting Spray,RMS Beauty,Serum,Monthly,136.33,11315.39,? 5000+,1.2,127,50ml,Combination,Male,Tube,Salicylic Acid,FALSE,UK
+Perfect Setting Spray,Natasha Denona,Highlighter,Weekly,16.27,1350.41,? 1000-? 1999,2.1,2094,50ml,Normal,Male,Jar,Glycerin,TRUE,Australia
+Magic Bronzer,NARS,Face Oil,Occasional,22.97,1906.51,? 1000-? 1999,4.4,2675,30ml,Normal,Unisex,Stick,Aloe Vera,TRUE,France
+Divine CC Cream,ColourPop,Makeup Remover,Daily,106.81,8865.23,? 5000+,2.4,8727,150ml,Sensitive,Unisex,Bottle,Vitamin C,TRUE,Italy
+Ultra Eyeliner,Pat McGrath Labs,Concealer,Weekly,88.68,7360.44,? 5000+,3.7,3839,50ml,Dry,Unisex,Stick,Aloe Vera,TRUE,UK
